@@ -29,6 +29,8 @@
 5. Garou (Legendary)
 6. Saitama (Legendary)
 
+***
+
 ### **Dandadan (UPDATE 1.5)**
 1. Okarun (Common)
 2. Aira (Common)
