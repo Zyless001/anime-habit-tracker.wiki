@@ -32,9 +32,9 @@
 ***
 
 ### **Dandadan (UPDATE 2.0)**
-1. Okarun (Common)
-2. Aira (Common)
-3. Jiji (Uncommon)
-4. Momo (Rare)
-5. Seiko (Rare)
-6. Turbo Granny (Legendary)
+1. Okarun (Common) ----- Came During Update (2.0)
+2. Aira (Common) ----- Came During Update (2.0)
+3. Jiji (Uncommon) ----- Came During Update (2.0)
+4. Momo (Rare) ----- Came During Update (2.0)
+5. Seiko (Rare) ----- Came During Update (2.0)
+6. Turbo Granny (Legendary) ----- Came During Update (2.0)
