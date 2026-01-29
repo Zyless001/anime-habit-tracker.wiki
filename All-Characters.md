@@ -1,37 +1,37 @@
 ### **Naruto (RELEASE)**
 
-1. Naruto (Common)
-2. Sakura (Common)
-3. Sasuke (Uncommon)
-4. Rock Lee (Uncommon)
-5. Kakashi (Rare)
-6. Tsunade (Rare)
-7. Madara (Legendary)
+1. Naruto (Common) ----- Came During Update (RELEASE)
+2. Sakura (Common) ----- Came During Update (RELEASE)
+3. Sasuke (Uncommon) ----- Came During Update (RELEASE)
+4. Rock Lee (Uncommon) ----- Came During Update (1.5)
+5. Kakashi (Rare) ----- Came During Update (RELEASE)
+6. Tsunade (Rare) ----- Came During Update (RELEASE)
+7. Madara (Legendary) ----- Came During Update (1.5)
 
 ***
 
 ### **One Piece (RELEASE)**
-1. Luffy (Common)
-2. Nami (Common)
-3. Sanji (Uncommon)
-4. Chopper (Rare)
-5. Zoro (Rare)
-6. Shanks (Legendary)
-7. Enel (Legendary)
+1. Luffy (Common) ----- Came During Update (RELEASE)
+2. Nami (Common) ----- Came During Update (RELEASE)
+3. Sanji (Uncommon) ----- Came During Update (RELEASE)
+4. Chopper (Rare) ----- Came During Update (RELEASE)
+5. Zoro (Rare) ----- Came During Update (RELEASE)
+6. Shanks (Legendary) ----- Came During Update (1.5)
+7. Enel (Legendary) ----- Came During Update (RELEASE)
 
 ***
 
 ### **One Punch Man (RELEASE)**
-1. Smile Man (Common)
-2. Mumen Rider (Uncommon)
-3. Fubuki (Uncommon)
-4. Genos (Rare)
-5. Garou (Legendary)
-6. Saitama (Legendary)
+1. Smile Man (Common) ----- Came During Update (RELEASE)
+2. Mumen Rider (Uncommon) ----- Came During Update (1.5)
+3. Fubuki (Uncommon) ----- Came During Update (RELEASE)
+4. Genos (Rare) ----- Came During Update (RELEASE)
+5. Garou (Legendary) ----- Came During Update (1.5)
+6. Saitama (Legendary) ----- Came During Update (RELEASE)
 
 ***
 
-### **Dandadan (UPDATE 1.5)**
+### **Dandadan (UPDATE 2.0)**
 1. Okarun (Common)
 2. Aira (Common)
 3. Jiji (Uncommon)
